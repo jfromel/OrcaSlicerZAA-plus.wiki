@@ -20,7 +20,6 @@ This build guide and the OrcaSlicerZAA+ additions were developed with AI assista
 All strategic decisions, code review, real-world testing, and print validation were done by [[@jfromel](https://github.com/jfromel)](https://github.com/jfromel). Claude provided technical guidance, debugging assistance, code implementation, and assisted with documentation.
 
 ### Session Stats
-- **Total time**: ~12 hours
 - **Conversation length**: 350+ messages
 - **Commits pushed**: 6+
 - **Successful builds**: 5
