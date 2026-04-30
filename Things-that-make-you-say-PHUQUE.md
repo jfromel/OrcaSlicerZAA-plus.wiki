@@ -1,6 +1,6 @@
 
 
-# Things that make you say PHUQUE
+# Things that make you say PHUQUE (even with the quiet inside your mind voice). I went through a long process of A, setting up the ZAA scripts, creating a post processing app for ZAA for Mac Silicone to forking 2.4.0 ZAA. Some problems I ran into when using Mac silicone when building from scratch are listed below. 
 
 Common issues and solutions for OrcaSlicerZAA+ features.
 
