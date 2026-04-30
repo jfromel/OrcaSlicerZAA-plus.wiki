@@ -1,6 +1,35 @@
 # Building from Source with my buddy Claude
 
-This guide covers building OrcaSlicerZAA+ from source on macOS. It was written based on a real build session on macOS Tahoe (26.x) with Apple Silicon — including all the errors we hit and how Claude and I fixed them. 
+This guide covers building OrcaSlicerZAA+ from source on macOS. OrcaSlicerZAA+ build based on a real session on macOS Tahoe (26.x) with Apple Silicon — including all the errors encountered, and how Claude and I fixed them.
+
+---
+
+## Tools Used
+
+This build guide and the OrcaSlicerZAA+ additions were developed with AI assistance:
+
+- **AI Assistant**: Claude Sonnet 4.6 by Anthropic
+- **Interface**: Claude.ai
+- **Date**: April 29, 2026
+- **macOS**: Tahoe 26.2
+- **Hardware**: Apple MacBook Pro M3 Pro 13"
+- **Xcode**: 26.4 SDK
+- **CMake**: 3.31.0
+- **OrcaSlicer base**: 2.4.0-dev (adob's ZAA branch)
+
+All strategic decisions, code review, real-world testing, and print validation were done by [[@jfromel](https://github.com/jfromel)](https://github.com/jfromel). Claude provided technical guidance, debugging assistance, code implementation, and assisted with documentation.
+
+### Session Stats
+- **Total time**: ~12 hours
+- **Conversation length**: 350+ messages
+- **Commits pushed**: 6+
+- **Successful builds**: 5
+- **Benchys printed**: 4 (baseline, SmoothStep, ZAA 0.05, ZAA 0.02)
+- **Lines of code changed**: ~50 lines across 3 files
+- **Errors encountered and solved**: 100+ across two days of development
+- **Wiki pages written**: 5
+- **Aliases created**: 2 (buildzaa, runzaa)
+- **Coffees consumed**: Not tracked
 
 ---
 
@@ -131,7 +160,7 @@ cp -r ~/OrcaSlicerZAA/build/arm64/OrcaSlicer/OrcaSlicer.app /Applications/OrcaSl
 
 ## Common Build Errors
 
-See the [[Things-that-make-you-say-PHUQUE]] page for detailed solutions to build errors.
+See the [[Things-that-make-you-say-PHUQUE]] wiki page for detailed solutions to build errors.
 
 ---
 
