@@ -1,8 +1,6 @@
----
-
 # Things that make you say PHUQUE (even with the quiet inside your mind voice).
 
-I went through a long process of setting up the ZAA scripts, creating a post processing app for ZAA for Mac Silicon to forking 2.4.0 ZAA and adding some features I wanted. I'm not a dev guy, I build guitar amps and pedals. Some problems I ran into when using Mac Silicon when building from scratch are listed below.
+I went through a long process of setting up the ZAA scripts, creating a post processing app for ZAA for Mac Silicon to forking 2.4.0 ZAA and adding some features I wanted. Some problems I ran into when using Mac Silicon when building from scratch are listed below.
 
 Common issues and solutions for OrcaSlicerZAA+ features.
 
@@ -98,8 +96,10 @@ codesign --force --deep --sign - /path/to/OrcaSlicer.app
 
 - Check the [[Z-Contouring-ZAA]] wiki page for detailed settings guidance
 - Check the [[Ironing-Patterns]] wiki page for pattern-specific tips
-- Open an issue at [[OrcaSlicerZAA-plus](https://github.com/jfromel/OrcaSlicerZAA-plus/issues)](https://github.com/jfromel/OrcaSlicerZAA-plus/issues)
 - For Z Contouring algorithm issues, comment on [[adob's PR #12736](https://github.com/OrcaSlicer/OrcaSlicer/pull/12736)](https://github.com/OrcaSlicer/OrcaSlicer/pull/12736)
+- For [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/issues) general issues, open an issue at [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/issues)
+
+A reminder that I am not a developer — if you find a solution to something not listed here, please feel free to fork the repo and have at it. The community is always welcome to improve on this work!
 
 ---
 
