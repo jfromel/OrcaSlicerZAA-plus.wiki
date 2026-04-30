@@ -2,7 +2,7 @@
 Welcome to the OrcaSlicerZAA+ documentation. This wiki covers the features added in this fork of adob's OrcaSlicer ZAA branch.
 
 ## Pages
-- [[Z-Contouring-ZAA]] — How Z Anti-Aliasing works, settings explained, and tips for best results
+- [[Z-Contouring - ZAA]] — How Z Anti-Aliasing works, settings explained, and tips for best results
 - [[Ironing-Patterns]] — All 8 ironing patterns explained with guidance on when to use each one
 - [[Things-that-make-you-say-PHUQUE]] — Troubleshooting common issues
 - [[Building-from-Source-with-my-buddy-Claude]] — Step by step build guide for macOS Tahoe
