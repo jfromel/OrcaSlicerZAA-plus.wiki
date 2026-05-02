@@ -5,7 +5,8 @@ I went through a long process of setting up the ZAA scripts, creating a post pro
 Common issues and solutions for OrcaSlicerZAA+ features.
 
 ---
-## What is that grinding noise? Your printer is most likely not broken. ZAA requires Z motion that the Z is not used to and it can be quite noisy and make you think something is wrong. 
+## What is that grinding noise? 
+**Your printer is most likely not broken. ZAA requires Z motion that the Z is not used to and it can be quite noisy and make you think something is wrong. 
 
 ### Poor extrusion quality / blobbing on top surfaces
 **Cause:** Print speed too high for Z Contouring.
